@@ -1,0 +1,6 @@
+{
+  "name": "PhasaCut",
+  "description": "Simple Thai language teaching video editor for slowing down phrases, repeating clips, and toggling listening-only subtitles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
